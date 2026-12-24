@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Blink Bot</string>
+    <string name="notification_channel">Blink Bot companion</string>
+    <string name="notification_title">Blink Bot is awake</string>
+    <string name="notification_text">Listening locally for Nova</string>
+</resources>

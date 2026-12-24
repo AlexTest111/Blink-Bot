@@ -1,0 +1,36 @@
+# Build outputs
+build/
+.gradle/
+*.apk
+*.ap_
+*.aab
+*.dex
+*.class
+bin/
+gen/
+out/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local machine config and secrets
+local.properties
+.env
+.env.*
+*.keystore
+*.jks
+*.pem
+*.p12
+google-services.json
+
+# IDE
+*.iml
+.idea/
+.vscode/
+*.swp
+*~
+
+# OS
+.DS_Store
+Thumbs.db
